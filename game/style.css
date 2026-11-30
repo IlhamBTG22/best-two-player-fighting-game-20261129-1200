@@ -1,0 +1,35 @@
+/* Page frame for Clash Forge: the canvas is the whole game, letterboxed on a dark page. */
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0b0e17;
+  overflow: hidden;
+}
+
+#stage-wrap {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  width: min(100vw, 177.78vh);
+  height: min(56.25vw, 100vh);
+  display: block;
+  background: #141a2e;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+  touch-action: none;
+  cursor: pointer;
+}
+
+/* Screen-reader status line: read aloud, never shown. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
